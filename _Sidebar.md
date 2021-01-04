@@ -2,6 +2,6 @@
 
 [Home](https://github.com/benbusby/vim-repoman/wiki/)
 
-## Guide
+## Guides
 
 [Issues](https://github.com/benbusby/vim-repoman/wiki/Issues)
