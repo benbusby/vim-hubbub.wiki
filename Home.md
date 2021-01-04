@@ -2,4 +2,4 @@ Welcome to the repoman wiki -- please refer to the following pages for detailed 
 
 For a general overview of all available commands and key mappings, refer to the repoman docs (`:h repoman`).
 
-* [Issues](https://github.com/benbusby/vim-repoman/wiki/2.-Issues)
+* [Issues](https://github.com/benbusby/vim-repoman/wiki/Issues)
