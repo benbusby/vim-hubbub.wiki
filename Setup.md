@@ -1,6 +1,14 @@
 # Setup
 
-Getting started with the plugin is fairly painless:
+### Prerequisites
+
+Repoman only requires access to two commands: `openssl` and `curl`. Both of these should already be available on your computer.
+
+_Note: For versions of OpenSSL < 1.1.1 or LibreSSL < 2.9.1, you'll need to add `let g:repoman_openssl_old = 1` to your .vimrc_
+
+### Init
+
+Getting started with the plugin is relatively simple:
 
 1. Generate a GitHub personal access token
     1. On GitHub, go to `Settings > Developer Settings > Personal Access Tokens`
