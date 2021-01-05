@@ -1,10 +1,10 @@
-## Overview
-
 [Home](https://github.com/benbusby/vim-repoman/wiki/)
+
+## Guides
 
 [Setup](https://github.com/benbusby/vim-repoman/wiki/Setup)
 
-## Guides
+[Basics](https://github.com/benbusby/vim-repoman/wiki/Basics)
 
 [Issues](https://github.com/benbusby/vim-repoman/wiki/Issues)
 
