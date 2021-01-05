@@ -1,8 +1,8 @@
 # Reviews
 
 - [Creating](#creating)
-- [Closing](#closing)
 - [Commenting](#commenting)
+- [Suggestions](#suggestions)
 - [Submitting](#submitting)
 
 ### Creating
@@ -32,6 +32,7 @@ With multiple lines selected in the buffer:
 ##### Single-Line
 With your cursor positioned over a line in the review buffer:
 1. Run `:RepoManSuggest`
+    * A new buffer will open containing the contents of the current line wrapped in the required suggestion formatting.
 2. Update the line of content in the resulting suggestion buffer
 3. Run `:RepoManPost` to save your suggestion
     * Note: This will add your suggestion to the buffer, but will not be published until submitting the full review (see [submitting](#submitting))
@@ -39,6 +40,7 @@ With your cursor positioned over a line in the review buffer:
 ##### Multi-Line
 With multiple lines selected in the buffer:
 1. Run `:RepoManSuggest`
+    * A new buffer will open containing the contents of the selected lines wrapped in the required suggestion formatting.
 2. Update the lines of content in the resulting suggestion buffer
 3. Run `:RepoManPost` to save your suggestion
     * Note: This will add your suggestion to the buffer, but will not be published until submitting the full review (see [submitting](#submitting))
