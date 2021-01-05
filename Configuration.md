@@ -36,6 +36,11 @@ The repoman plugin provides a number of configuration settings with varying purp
 <hr>
 
 #### Miscellaneous
+
+If you're feeling generous, you can optionally include a footer in your comments/issues made with repoman to help support the project:
+
 - `g:repoman_footer` - Include/exclude the vim-repoman footer from comments/issues
   - `0`: (Default) Exclude
   - `1`: Include
+
+[[/images/footer-example.png|repoman footer example]]
