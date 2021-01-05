@@ -13,3 +13,9 @@
 [Reviews](https://github.com/benbusby/vim-repoman/wiki/Reviews)
 
 [Comments](https://github.com/benbusby/vim-repoman/wiki/Comments)
+
+## Other
+
+[Configuration](https://github.com/benbusby/vim-repoman/wiki/Configuration)
+
+[Keybindings](https://github.com/benbusby/vim-repoman/wiki/Keybindings)
