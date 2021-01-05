@@ -5,12 +5,16 @@
 - [Suggestions](#suggestions)
 - [Submitting](#submitting)
 
+<hr>
+
 ### Creating
 
 To create a review for a pull request, from the pull request details view:
 * Run `:RepoManReview new`
 
 This will open a new buffer containing a diff of the most recent changes for the current pull request.
+
+<hr>
 
 ### Commenting
 
@@ -26,6 +30,8 @@ With multiple lines selected in the buffer:
 1. Run `:RepoManComment`
 
 ...(same process as single line comments)
+
+<hr>
 
 ### Suggestions
 
@@ -44,6 +50,8 @@ With multiple lines selected in the buffer:
 2. Update the lines of content in the resulting suggestion buffer
 3. Run `:RepoManPost` to save your suggestion
     * Note: This will add your suggestion to the buffer, but will not be published until submitting the full review (see [submitting](#submitting))
+
+<hr>
 
 ### Submitting
 Once you are finished with the review:
