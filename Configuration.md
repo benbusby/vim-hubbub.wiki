@@ -32,6 +32,10 @@ The repoman plugin provides a number of configuration settings with varying purp
 - `g:repoman_openssl_old` - Rely on commands that work with older versions of OpenSSL / LibreSSL
   - `0`: (Default) Disabled
   - `1`: Enabled
+- `g:repoman_short_commands` - Toggle the `:RepoMan<command>` requirement for all commands
+  - `0`: (Default) Off
+  - `1`: On
+  - Example: `:RepoManComment` becomes `:Comment` when enabled
 
 <hr>
 
