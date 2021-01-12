@@ -12,8 +12,8 @@
 ### Navigating
 
 In a repo's issue list view:
-* Use `J` and `K` to move the cursor up and down between the issues in the list.
-* Use `H` and `L` to fetch the previous page (`H`) or next page (`L`) of issues for the repo.
+* Use `shift+J` and `shift+K` to move the cursor up and down between the issues in the list.
+* Use `shift+H` and `shift+L` to fetch the previous page (`H`) or next page (`L`) of issues for the repo.
 
 <hr>
 
