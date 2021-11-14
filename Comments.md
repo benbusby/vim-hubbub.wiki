@@ -25,32 +25,32 @@ All comments are displayed by default on the issue/PR details view.
 ### Creating
 
 With your cursor positioned anywhere in an issue details view:
-1. Run `:RepoManComment`
+1. Run `:HubbubComment`
 2. Write your comment in the resulting buffer
-3. Run `:RepoManPost` to post your comment
+3. Run `:HubbubPost` to post your comment
 
 <hr>
 
 ### Editing
 
 With your cursor positioned over one of your comments in an issue/PR details view:
-1. Run `:RepoManEdit`
+1. Run `:HubbubEdit`
 2. Update the contents of the comment in the resulting buffer
-3. Run `:RepoManPost` to update your comment
+3. Run `:HubbubPost` to update your comment
 
 <hr>
 
 ### Deleting
 
 With your cursor positioned over one of your comments in an issue/PR details view:
-* Run `:RepoManDelete`
+* Run `:HubbubDelete`
 
 <hr>
 
 ### Reacting
 
 With your cursor positioned over a comment in an issue/PR details view:
-* Run `:RepoManReact [reaction]`
+* Run `:HubbubReact [reaction]`
     * `[reaction]` can be any of the following:
         * +1
         * -1

@@ -26,16 +26,16 @@ In a repo's issue list view, hit `<Enter>` when your cursor is positioned over t
 ### Creating
 
 To create a new issue, from the repo's issue list view:
-1. Run `:RepoManNew issue`
+1. Run `:HubbubNew issue`
 2. Fill out the issue details in the resulting buffer
-3. Run `:RepoManPost` when you are finished
+3. Run `:HubbubPost` when you are finished
 
 <hr>
 
 ### Closing
 
 With your cursor positioned over an issue in the repo's issue list view:
-1. Run `:RepoManClose`
+1. Run `:HubbubClose`
 2. Enter `y` in the confirmation dialog
 
 This also works if your cursor is located anywhere in an issue details view.
@@ -45,15 +45,15 @@ This also works if your cursor is located anywhere in an issue details view.
 ### Commenting
 
 With your cursor positioned anywhere in an issue details view:
-1. Run `:RepoManComment`
+1. Run `:HubbubComment`
 2. Write your comment in the resulting buffer
-3. Run `:RepoManPost` to post your comment
+3. Run `:HubbubPost` to post your comment
 
 <hr>
 
 ### Labeling
 
 With your cursor positioned over an issue in the repo's issue list view:
-1. Run `:RepoManLabel`
+1. Run `:HubbubLabel`
 2. In the resulting label list buffer, hit `<Enter>` to select/deselect labels for the issue
-3. Run `:RepoManPost` to submit the final list of labels for the issue
+3. Run `:HubbubPost` to submit the final list of labels for the issue
